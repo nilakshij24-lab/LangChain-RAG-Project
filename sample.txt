@@ -1,0 +1,15 @@
+Python is a high-level programming language.
+It is easy to learn and understand.
+
+Python is used in web development, data science,
+machine learning, artificial intelligence and automation.
+
+LangChain is a framework used to develop applications
+powered by large language models.
+
+RAG stands for Retrieval Augmented Generation.
+It retrieves relevant information from external documents
+before generating an answer using a language model.
+
+FAISS is a library used for efficient similarity search
+and clustering of dense vectors.
